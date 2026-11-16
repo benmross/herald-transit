@@ -1,6 +1,6 @@
 ---
 name: transit
-description: Plan and check public transit trips in the DC region for the user: Metrobus, Metrorail and Montgomery County Ride On. Use for any question about getting somewhere by bus or Metro, when to leave, whether a bus is coming or running late, where a bus is right now, which stop to use, and whether a detour, game day or service alert affects a trip. Also for trip timing around events (movies, games, appointments).
+description: "Plan and check public transit trips in the DC region for the user: Metrobus, Metrorail and Montgomery County Ride On. Use for any question about getting somewhere by bus or Metro, when to leave, whether a bus is coming or running late, where a bus is right now, which stop to use, and whether a detour, game day or service alert affects a trip. Also for trip timing around events (movies, games, appointments)."
 ---
 
 # Transit
