@@ -40,3 +40,5 @@ detours that skip stops the advisory says are served.
   traffic on 16 Oct 2026; `lib/transit/live.py` documents them. They are
   public and unauthenticated. If the county ships a real GTFS-realtime feed,
   this should switch to it.
+
+MIT licensed, see [`LICENSE`](LICENSE).
